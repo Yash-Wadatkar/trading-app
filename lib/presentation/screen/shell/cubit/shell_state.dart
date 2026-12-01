@@ -3,21 +3,12 @@ part of 'shell_cubit.dart';
 enum ShellTab { markets, watchlists, holdings }
 
 class ShellState extends Equatable {
-  const ShellState({
-    this.tab = ShellTab.markets,
-    this.showPerformanceOverlay = false,
-  });
+  const ShellState({this.tab = ShellTab.markets});
 
   final ShellTab tab;
-  final bool showPerformanceOverlay;
 
-  ShellState copyWith({ShellTab? tab, bool? showPerformanceOverlay}) =>
-      ShellState(
-        tab: tab ?? this.tab,
-        showPerformanceOverlay:
-            showPerformanceOverlay ?? this.showPerformanceOverlay,
-      );
+  ShellState copyWith({ShellTab? tab}) => ShellState(tab: tab ?? this.tab);
 
   @override
-  List<Object> get props => [tab, showPerformanceOverlay];
+  List<Object> get props => [tab];
 }

@@ -49,9 +49,7 @@ The app has three tabs: **Markets**, **Watchlists** and **Holdings**. Tapping a 
 
 - The Markets tab lists all 10 stocks with LTP, change and change %.
 - A price flashes **green** when it moves up and **red** when it moves down.
-- Tap the **LIVE** chip in the header to open the feed simulator:
-  - **Tick rate:** 1, 2, 5, 10 or 20 price updates per stock per second. 5 and above is marked **STRESS**.
-  - **Performance overlay:** Flutter's frame-timing graphs, to check smoothness under load.
+- Tap the **LIVE** chip in the header to open the feed simulator and set the **tick rate**: 1, 2, 5, 10 or 20 price updates per stock per second. 5 and above is marked **STRESS**.
 - The chip also shows the measured number of price updates per second.
 
 ### 3. Buy/Sell ticket
@@ -87,7 +85,7 @@ The app has three tabs: **Markets**, **Watchlists** and **Holdings**. Tapping a 
 
 | To check | Do this |
 |---|---|
-| Smooth under load | Markets → tap **LIVE** → set the rate to **20** (200 updates/sec across all stocks) → turn on the performance overlay → scroll the list |
+| Smooth under load | Markets → tap **LIVE** → set the rate to **20** (200 updates/sec across all stocks) → scroll the list |
 | Same price on two lists | Add the same stock to two watchlists and switch between them |
 | Reordering keeps prices correct | Drag a row to a new position and watch its price keep updating |
 | Data survives a restart | Create a list, place an order, close the app completely, then reopen it |

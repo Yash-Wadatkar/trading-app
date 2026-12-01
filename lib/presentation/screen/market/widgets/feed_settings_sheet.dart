@@ -7,7 +7,6 @@ import 'package:trading_app/presentation/manager/dimens.dart';
 import 'package:trading_app/presentation/manager/string_manager.dart';
 import 'package:trading_app/presentation/manager/style_manager.dart';
 import 'package:trading_app/presentation/screen/market/cubit/market_cubit.dart';
-import 'package:trading_app/presentation/screen/shell/cubit/shell_cubit.dart';
 
 class FeedSettingsSheet extends StatelessWidget {
   const FeedSettingsSheet({super.key});
@@ -80,19 +79,6 @@ class FeedSettingsSheet extends StatelessWidget {
                   StringManager.tickRateSummary(total, state.throughput),
                   style: StyleManager.priceSmall.copyWith(
                     color: ColorManager.textSecondary,
-                  ),
-                ),
-                const SizedBox(height: Space.lg),
-                const Divider(),
-                BlocSelector<ShellCubit, ShellState, bool>(
-                  selector: (state) => state.showPerformanceOverlay,
-                  builder: (context, showOverlay) => SwitchListTile(
-                    contentPadding: EdgeInsets.zero,
-                    title: const Text(StringManager.performanceOverlay),
-                    subtitle: const Text(StringManager.performanceOverlayHint),
-                    value: showOverlay,
-                    onChanged: (_) =>
-                        context.read<ShellCubit>().performanceOverlayToggled(),
                   ),
                 ),
               ],

@@ -7,8 +7,4 @@ class ShellCubit extends Cubit<ShellState> {
   ShellCubit() : super(const ShellState());
 
   void tabSelected(ShellTab tab) => emit(state.copyWith(tab: tab));
-
-  void performanceOverlayToggled() => emit(
-    state.copyWith(showPerformanceOverlay: !state.showPerformanceOverlay),
-  );
 }

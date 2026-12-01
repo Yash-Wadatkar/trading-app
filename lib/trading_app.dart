@@ -22,15 +22,11 @@ class TradingApp extends StatelessWidget {
           create: (_) => getIt<WatchlistsCubit>()..load(),
         ),
       ],
-      child: BlocSelector<ShellCubit, ShellState, bool>(
-        selector: (state) => state.showPerformanceOverlay,
-        builder: (context, showPerformanceOverlay) => MaterialApp(
-          title: StringManager.appTitle,
-          debugShowCheckedModeBanner: false,
-          theme: ThemeManager.dark(),
-          showPerformanceOverlay: showPerformanceOverlay,
-          home: const MainShellScreen(),
-        ),
+      child: MaterialApp(
+        title: StringManager.appTitle,
+        debugShowCheckedModeBanner: false,
+        theme: ThemeManager.dark(),
+        home: const MainShellScreen(),
       ),
     );
   }

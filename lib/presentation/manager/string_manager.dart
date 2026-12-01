@@ -28,8 +28,6 @@ abstract final class StringManager {
   static String tickRateSummary(int total, int measured) =>
       '≈ $total ticks/s across all stocks · measured $measured/s';
   static const stressBadge = 'STRESS';
-  static const performanceOverlay = 'Performance overlay';
-  static const performanceOverlayHint = 'Show frame timing graphs';
 
   static const watchlistOverline = 'YOUR LISTS';
   static const watchlistTitle = 'Watchlists';
